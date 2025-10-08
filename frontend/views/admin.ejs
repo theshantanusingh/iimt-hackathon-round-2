@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel - Hackathon</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="/js/admin.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="/dashboard" class="nav-link">Dashboard</a>
+      <a href="/submit" class="nav-link">Submit</a>
+      <a href="/leaderboard" class="nav-link">Leaderboard</a>
+      <a href="/admin" class="nav-link">Admin</a>
+      <a href="#" class="nav-link" onclick="logout()">Logout</a>
+    </div>
+  </nav>
+  <div class="container">
+    <h1>Admin Command Center</h1>
+    <p>Review and manage team submissions. Your decisions shape the future of innovation.</p>
+
+    <div class="admin-container">
+      <h2>Pending Submissions</h2>
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Team</th>
+            <th>Project Title</th>
+            <th>Submitted At</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="submissions-body">
+          <tr>
+            <td colspan="4" style="text-align: center; color: #aaffaa;">Loading submissions...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cta">
+      <a href="/leaderboard" class="btn">View Leaderboard</a>
+      <a href="/" class="btn">Return to Base</a>
+    </div>
+  </div>
+
+</body>
+</html>

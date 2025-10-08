@@ -1,0 +1,370 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #000000, #001122);
+  color: #00ff88;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Matrix-like background effect */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><text fill="%2300ff88" font-size="10" opacity="0.05">0101010101</text></svg>') repeat;
+  z-index: -1;
+  animation: matrix 20s linear infinite;
+}
+
+@keyframes matrix {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-100px); }
+}
+
+/* Text hierarchy */
+h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  text-shadow: 0 0 20px #00ff88, 0 0 40px #0088ff;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  text-shadow: 0 0 15px #00ff88;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 2rem;
+  font-weight: 600;
+  text-shadow: 0 0 10px #00ff88;
+}
+
+p {
+  font-size: 1.2rem;
+  color: #aaffaa;
+  margin-bottom: 1.5rem;
+}
+
+/* Buttons and links */
+.btn, button, a {
+  display: inline-block;
+  padding: 15px 30px;
+  background: linear-gradient(45deg, #00ff88, #0088ff);
+  color: #000;
+  text-decoration: none;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 255, 136, 0.4);
+  cursor: pointer;
+}
+
+.btn:hover, button:hover, a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 255, 136, 0.6);
+  background: linear-gradient(45deg, #0088ff, #00ff88);
+}
+
+/* Layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #00ff88, transparent);
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% { box-shadow: 0 0 5px #00ff88; }
+  100% { box-shadow: 0 0 20px #00ff88, 0 0 30px #0088ff; }
+}
+
+.description {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.cta {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+  .cta {
+    flex-direction: column;
+    align-items: center;
+  }
+  .btn, button, a {
+    padding: 12px 24px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem;
+  }
+  .container {
+    padding: 0 15px;
+  }
+}
+/* Form styles */
+form {
+  margin: 40px 0;
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500;
+  color: #00ff88;
+}
+
+input {
+  padding: 12px;
+  border: 2px solid #00ff88;
+  background: rgba(0, 255, 136, 0.1);
+  color: #00ff88;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 300px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #0088ff;
+  box-shadow: 0 0 10px rgba(0, 136, 255, 0.5);
+}
+
+/* Form groups */
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.member-group {
+  border: 1px solid #00ff88;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: rgba(0, 255, 136, 0.05);
+}
+
+.member-group h4 {
+  color: #00ff88;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.register-form {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.register-form h3 {
+  color: #00ff88;
+  text-align: center;
+  margin: 30px 0 20px;
+}
+
+/* Leaderboard table */
+.leaderboard-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  overflow-x: auto;
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(0, 255, 136, 0.05);
+  border: 1px solid #00ff88;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid rgba(0, 255, 136, 0.3);
+}
+
+.leaderboard-table th {
+  background: linear-gradient(45deg, #00ff88, #0088ff);
+  color: #000;
+  font-weight: 600;
+}
+
+.leaderboard-table tr:nth-child(even) {
+  background: rgba(0, 255, 136, 0.02);
+}
+
+.leaderboard-table tr:hover {
+  background: rgba(0, 255, 136, 0.1);
+}
+
+/* Admin table */
+.admin-container {
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.admin-container h2 {
+  color: #00ff88;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(0, 255, 136, 0.05);
+  border: 1px solid #00ff88;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid rgba(0, 255, 136, 0.3);
+}
+
+.admin-table th {
+  background: linear-gradient(45deg, #00ff88, #0088ff);
+  color: #000;
+  font-weight: 600;
+}
+
+.admin-table tr:nth-child(even) {
+  background: rgba(0, 255, 136, 0.02);
+}
+
+.admin-table tr:hover {
+  background: rgba(0, 255, 136, 0.1);
+}
+
+.approve-btn {
+  background: linear-gradient(45deg, #00ff88, #00aa66) !important;
+  margin-right: 10px;
+}
+
+.reject-btn {
+  background: linear-gradient(45deg, #ff4444, #cc0000) !important;
+}
+
+/* Dashboard */
+.dashboard-section {
+  margin: 40px 0;
+  padding: 20px;
+  background: rgba(0, 255, 136, 0.05);
+  border: 1px solid #00ff88;
+  border-radius: 10px;
+}
+
+.dashboard-section h2 {
+  color: #00ff88;
+  margin-bottom: 20px;
+}
+
+.dashboard-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.dashboard-section li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(0, 255, 136, 0.2);
+}
+
+/* Navigation bar */
+.navbar {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 15px 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  border-bottom: 1px solid #00ff88;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.nav-link {
+  color: #00ff88;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #0088ff;
+  text-shadow: 0 0 10px #0088ff;
+}
+
+/* Adjust body padding for fixed nav */
+body {
+  padding-top: 80px;
+}
