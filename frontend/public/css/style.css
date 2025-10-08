@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 * {
   margin: 0;
@@ -8,8 +8,8 @@
 
 body {
   font-family: 'Inter', sans-serif;
-  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
-  color: #e0e0e0;
+  background-color: #000000;
+  color: #ffffff;
   line-height: 1.6;
   overflow-x: hidden;
   min-height: 100vh;
@@ -17,9 +17,8 @@ body {
 
 /* Text hierarchy */
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Playfair Display', serif;
   font-weight: 600;
-  color: #f8f8f8;
+  color: #ffffff;
   margin-bottom: 1rem;
 }
 
@@ -41,7 +40,7 @@ h3 {
 
 p {
   font-size: 1.125rem;
-  color: #b8b8b8;
+  color: #cccccc;
   margin-bottom: 1.5rem;
   line-height: 1.7;
 }
@@ -49,25 +48,16 @@ p {
 /* Buttons and links */
 .btn, button, a {
   display: inline-block;
-  padding: 14px 28px;
-  background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
-  color: #f0f0f0;
+  padding: 12px 24px;
+  background-color: #666666;
+  color: #ffffff;
   text-decoration: none;
-  border: 1px solid #c0c0c0;
-  border-radius: 8px;
+  border: none;
+  border-radius: 6px;
   font-weight: 500;
   font-size: 1rem;
-  transition: all 0.3s ease;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
   cursor: pointer;
   font-family: 'Inter', sans-serif;
-}
-
-.btn:hover, button:hover, a:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 16px rgba(192, 192, 192, 0.2);
-  background: linear-gradient(135deg, #3a3a3a 0%, #2a2a2a 100%);
-  border-color: #d0d0d0;
 }
 
 /* Layout */
@@ -84,18 +74,18 @@ p {
   justify-content: center;
   min-height: 100vh;
   text-align: center;
-  position: relative;
   padding: 80px 0;
 }
 
 .description {
-  padding: 100px 0;
+  padding: 80px 0;
   text-align: center;
+  background-color: #111111;
 }
 
 .cta {
   display: flex;
-  gap: 24px;
+  gap: 16px;
   justify-content: center;
   flex-wrap: wrap;
   margin-top: 2rem;
@@ -114,7 +104,7 @@ p {
     align-items: center;
   }
   .btn, button, a {
-    padding: 12px 24px;
+    padding: 10px 20px;
     font-size: 0.95rem;
   }
 }
@@ -130,7 +120,7 @@ p {
 
 /* Form styles */
 form {
-  margin: 48px 0;
+  margin: 32px 0;
   text-align: center;
 }
 
@@ -138,33 +128,31 @@ label {
   display: block;
   margin-bottom: 8px;
   font-weight: 500;
-  color: #d0d0d0;
+  color: #ffffff;
   font-size: 0.95rem;
 }
 
 input, textarea, select {
-  padding: 14px 16px;
-  border: 1px solid #555;
-  background: rgba(42, 42, 42, 0.8);
-  color: #f0f0f0;
+  padding: 12px 16px;
+  border: 1px solid #666666;
+  background-color: #333333;
+  color: #ffffff;
   border-radius: 6px;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
   width: 100%;
   max-width: 320px;
   font-size: 1rem;
-  transition: all 0.3s ease;
   font-family: 'Inter', sans-serif;
 }
 
 input:focus, textarea:focus, select:focus {
   outline: none;
-  border-color: #888;
-  box-shadow: 0 0 0 3px rgba(136, 136, 136, 0.1);
+  border-color: #cccccc;
 }
 
 /* Form groups */
 .form-group {
-  margin-bottom: 24px;
+  margin-bottom: 20px;
   text-align: left;
   max-width: 400px;
   margin-left: auto;
@@ -172,19 +160,18 @@ input:focus, textarea:focus, select:focus {
 }
 
 .member-group {
-  border: 1px solid #444;
+  border: 1px solid #666666;
   border-radius: 8px;
-  padding: 24px;
-  margin-bottom: 24px;
-  background: rgba(26, 26, 26, 0.5);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #222222;
 }
 
 .member-group h4 {
-  color: #e0e0e0;
+  color: #ffffff;
   margin-bottom: 16px;
   text-align: center;
-  font-family: 'Playfair Display', serif;
+  font-family: 'Inter', sans-serif;
 }
 
 .register-form {
@@ -193,121 +180,108 @@ input:focus, textarea:focus, select:focus {
 }
 
 .register-form h3 {
-  color: #f0f0f0;
+  color: #ffffff;
   text-align: center;
-  margin: 40px 0 24px;
-  font-family: 'Playfair Display', serif;
+  margin: 32px 0 20px;
+  font-family: 'Inter', sans-serif;
 }
 
 /* Leaderboard table */
 .leaderboard-container {
   max-width: 1000px;
-  margin: 48px auto;
+  margin: 40px auto;
   overflow-x: auto;
 }
 
 .leaderboard-table {
   width: 100%;
   border-collapse: collapse;
-  background: rgba(26, 26, 26, 0.8);
-  border: 1px solid #444;
+  background-color: #000000;
+  border: 1px solid #666666;
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
 }
 
 .leaderboard-table th,
 .leaderboard-table td {
   padding: 16px;
   text-align: left;
-  border-bottom: 1px solid #333;
+  border-bottom: 1px solid #666666;
 }
 
 .leaderboard-table th {
-  background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
-  color: #f0f0f0;
+  background-color: #222222;
+  color: #ffffff;
   font-weight: 600;
   font-family: 'Inter', sans-serif;
 }
 
 .leaderboard-table tr:nth-child(even) {
-  background: rgba(42, 42, 42, 0.3);
-}
-
-.leaderboard-table tr:hover {
-  background: rgba(64, 64, 64, 0.3);
+  background-color: #111111;
 }
 
 /* Admin table */
 .admin-container {
   max-width: 1200px;
-  margin: 48px auto;
+  margin: 40px auto;
 }
 
 .admin-container h2 {
-  color: #f0f0f0;
+  color: #ffffff;
   text-align: center;
-  margin-bottom: 24px;
-  font-family: 'Playfair Display', serif;
+  margin-bottom: 20px;
+  font-family: 'Inter', sans-serif;
 }
 
 .admin-table {
   width: 100%;
   border-collapse: collapse;
-  background: rgba(26, 26, 26, 0.8);
-  border: 1px solid #444;
+  background-color: #000000;
+  border: 1px solid #666666;
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
 }
 
 .admin-table th,
 .admin-table td {
   padding: 16px;
   text-align: left;
-  border-bottom: 1px solid #333;
+  border-bottom: 1px solid #666666;
 }
 
 .admin-table th {
-  background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
-  color: #f0f0f0;
+  background-color: #222222;
+  color: #ffffff;
   font-weight: 600;
   font-family: 'Inter', sans-serif;
 }
 
 .admin-table tr:nth-child(even) {
-  background: rgba(42, 42, 42, 0.3);
-}
-
-.admin-table tr:hover {
-  background: rgba(64, 64, 64, 0.3);
+  background-color: #111111;
 }
 
 .approve-btn {
-  background: linear-gradient(135deg, #2a5a2a 0%, #1a4a1a 100%) !important;
-  border-color: #4a8a4a !important;
+  background-color: #666666 !important;
   margin-right: 8px;
 }
 
 .reject-btn {
-  background: linear-gradient(135deg, #5a2a2a 0%, #4a1a1a 100%) !important;
-  border-color: #8a4a4a !important;
+  background-color: #999999 !important;
 }
 
 /* Dashboard */
 .dashboard-section {
-  margin: 48px 0;
-  padding: 32px;
-  background: rgba(26, 26, 26, 0.5);
-  border: 1px solid #444;
+  margin: 32px 0;
+  padding: 24px;
+  background-color: #222222;
+  border: 1px solid #666666;
   border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
 }
 
 .dashboard-section h2 {
-  color: #f0f0f0;
-  margin-bottom: 24px;
-  font-family: 'Playfair Display', serif;
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-family: 'Inter', sans-serif;
 }
 
 .dashboard-section ul {
@@ -316,21 +290,20 @@ input:focus, textarea:focus, select:focus {
 }
 
 .dashboard-section li {
-  padding: 12px 0;
-  border-bottom: 1px solid #333;
-  color: #c0c0c0;
+  padding: 8px 0;
+  border-bottom: 1px solid #666666;
+  color: #cccccc;
 }
 
 /* Navigation bar */
 .navbar {
-  background: rgba(15, 15, 15, 0.95);
+  background-color: #000000;
   padding: 16px 0;
   position: fixed;
   top: 0;
   width: 100%;
   z-index: 1000;
-  border-bottom: 1px solid #333;
-  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #666666;
 }
 
 .nav-container {
@@ -339,20 +312,14 @@ input:focus, textarea:focus, select:focus {
   padding: 0 24px;
   display: flex;
   justify-content: center;
-  gap: 32px;
+  gap: 24px;
 }
 
 .nav-link {
-  color: #c0c0c0;
+  color: #ffffff;
   text-decoration: none;
   font-weight: 500;
-  transition: all 0.3s ease;
   font-size: 0.95rem;
-}
-
-.nav-link:hover {
-  color: #f0f0f0;
-  text-shadow: 0 0 8px rgba(240, 240, 240, 0.3);
 }
 
 /* Adjust body padding for fixed nav */
@@ -368,7 +335,14 @@ body {
 
 small {
   font-size: 0.875rem;
-  color: #888;
+  color: #cccccc;
   margin-top: 4px;
   display: block;
+}
+
+/* Icon styles */
+.icon {
+  font-size: 24px;
+  color: #666666;
+  margin-bottom: 16px;
 }

@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Submit Project - Hackathon</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <link rel="stylesheet" href="/css/style.css">
   <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
   <script src="/js/submit.js"></script>
@@ -19,8 +20,11 @@
    </div>
  </nav>
   <div class="container">
-    <h1>Submit Your Project</h1>
-    <p>Submit your project for evaluation. Showcase your team's work and innovation.</p>
+    <div style="text-align: center; margin-bottom: 40px;">
+      <i class="fas fa-terminal icon"></i>
+      <h1>Submit Your Project</h1>
+      <p>Submit your project for evaluation. Showcase your team's work and innovation.</p>
+    </div>
     <form class="submit-form">
       <div class="form-group">
         <label for="taskTitle">Project Title:</label>
@@ -30,7 +34,7 @@
       <div class="form-group">
         <label for="files">Upload Files:</label>
         <input type="file" id="files" name="files" multiple accept=".zip,.rar,.tar.gz,.pdf,.doc,.docx">
-        <small style="color: #aaffaa;">Upload your project files (ZIP, RAR, etc.) or documentation</small>
+        <small>Upload your project files (ZIP, RAR, etc.) or documentation</small>
       </div>
 
       <div class="form-group">
@@ -48,11 +52,11 @@
         <input type="url" id="additionalLink" name="links[]" placeholder="Any other relevant link">
       </div>
 
-      <button type="submit" class="btn">Launch Submission</button>
+      <button type="submit" class="btn">Submit Project</button>
     </form>
     <div class="cta">
       <a href="/dashboard" class="btn">Back to Dashboard</a>
-      <a href="/" class="btn">Return to Base</a>
+      <a href="/" class="btn">Return to Home</a>
     </div>
   </div>
 

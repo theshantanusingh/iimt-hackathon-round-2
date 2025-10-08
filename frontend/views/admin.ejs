@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Admin Panel - Hackathon</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <link rel="stylesheet" href="/css/style.css">
   <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
   <script src="/js/admin.js"></script>
@@ -19,8 +20,11 @@
     </div>
   </nav>
   <div class="container">
-    <h1>Admin Panel</h1>
-    <p>Review and manage team submissions.</p>
+    <div style="text-align: center; margin-bottom: 40px;">
+      <i class="fas fa-user-shield icon"></i>
+      <h1>Admin Panel</h1>
+      <p>Review and manage team submissions.</p>
+    </div>
 
     <div class="admin-container">
       <h2>Pending Submissions</h2>
@@ -35,7 +39,9 @@
         </thead>
         <tbody id="submissions-body">
           <tr>
-            <td colspan="4" style="text-align: center; color: #aaffaa;">Loading submissions...</td>
+            <td colspan="4" style="text-align: center;">
+              <div class="loading-spinner"></div>
+            </td>
           </tr>
         </tbody>
       </table>
@@ -43,7 +49,7 @@
 
     <div class="cta">
       <a href="/leaderboard" class="btn">View Leaderboard</a>
-      <a href="/" class="btn">Return to Base</a>
+      <a href="/" class="btn">Return to Home</a>
     </div>
   </div>
 

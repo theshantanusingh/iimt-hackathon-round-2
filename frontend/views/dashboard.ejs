@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Team Dashboard - Hackathon</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <link rel="stylesheet" href="/css/style.css">
   <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
   <script src="/js/dashboard.js"></script>
@@ -19,27 +20,30 @@
    </div>
  </nav>
   <div class="container">
-    <h1>Team Dashboard</h1>
-    <p>Welcome back. Monitor your progress and manage your submissions.</p>
+    <div style="text-align: center; margin-bottom: 40px;">
+      <i class="fas fa-terminal icon"></i>
+      <h1>Team Dashboard</h1>
+      <p>Welcome back. Monitor your progress and manage your submissions.</p>
+    </div>
 
     <div class="dashboard-section">
       <h2>Your Team</h2>
       <div id="team-info">
-        <p style="color: #aaffaa;">Loading team information...</p>
+        <div class="loading-spinner"></div>
       </div>
     </div>
 
     <div class="dashboard-section">
       <h2>Your Submissions</h2>
       <div id="submissions-list">
-        <p style="color: #aaffaa;">Loading submissions...</p>
+        <div class="loading-spinner"></div>
       </div>
     </div>
 
     <div class="cta">
       <a href="/submit" class="btn">Submit New Project</a>
       <a href="/leaderboard" class="btn">View Leaderboard</a>
-      <a href="/" class="btn">Logout</a>
+      <a href="/" class="btn" onclick="logout()">Logout</a>
     </div>
   </div>
 
